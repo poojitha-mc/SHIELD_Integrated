@@ -1,0 +1,9 @@
+# Match the sidebar navigation radio indicator to the cyan selection highlight.
+[client]
+toolbarMode = "minimal"
+
+[theme.light.sidebar]
+primaryColor = "#28C0E8"
+
+[theme.dark.sidebar]
+primaryColor = "#28C0E8"

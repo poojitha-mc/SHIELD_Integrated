@@ -1,0 +1,134 @@
+{
+  "checkpoint_path": "models\\federated_global_lstm.pt",
+  "validation_dataset_path": "data\\processed\\validation_windows.npz",
+  "test_dataset_path": "data\\processed\\test_windows.npz",
+  "preprocessing_contract": "frozen validation_windows.npz for threshold selection and test_windows.npz for final scoring",
+  "threshold_source": "data\\processed\\validation_windows.npz",
+  "global_validation_threshold": 0.2908160984516144,
+  "global_validation_f1_at_threshold": 0.9167583425009168,
+  "decision_thresholds_by_cloud": {
+    "AWS": 0.14914128184318542,
+    "Azure": 0.20697009563446045,
+    "GCP": 0.9436782598495483
+  },
+  "validation_f1_by_cloud": {
+    "AWS": 1.0,
+    "Azure": 0.9936708860759493,
+    "GCP": 0.9150622876557192
+  },
+  "python_device": "cpu",
+  "pytorch_version": "2.5.1+cpu",
+  "window_count": 2100,
+  "test_metrics": {
+    "accuracy": 0.9461904761904761,
+    "precision": 0.9234527687296417,
+    "recall": 0.9835212489158717,
+    "f1": 0.9525409491810164,
+    "roc_auc": 0.960974584459438,
+    "confusion_matrix": [
+      [
+        853,
+        94
+      ],
+      [
+        19,
+        1134
+      ]
+    ],
+    "false_positives": 94,
+    "false_negatives": 19,
+    "normal_support": 947,
+    "anomalous_support": 1153,
+    "decision_threshold": "per-cloud validation thresholds"
+  },
+  "test_metrics_global_threshold": {
+    "accuracy": 0.8580952380952381,
+    "precision": 0.807332854061826,
+    "recall": 0.97398091934085,
+    "f1": 0.8828616352201258,
+    "roc_auc": 0.960974584459438,
+    "confusion_matrix": [
+      [
+        679,
+        268
+      ],
+      [
+        30,
+        1123
+      ]
+    ],
+    "false_positives": 268,
+    "false_negatives": 30,
+    "normal_support": 947,
+    "anomalous_support": 1153,
+    "decision_threshold": 0.2908160984516144
+  },
+  "per_cloud_test_metrics": {
+    "AWS": {
+      "accuracy": 0.9859943977591037,
+      "precision": 0.9807162534435262,
+      "recall": 0.9916434540389972,
+      "f1": 0.9861495844875346,
+      "roc_auc": 0.9980697555808389,
+      "confusion_matrix": [
+        [
+          348,
+          7
+        ],
+        [
+          3,
+          356
+        ]
+      ],
+      "false_positives": 7,
+      "false_negatives": 3,
+      "normal_support": 355,
+      "anomalous_support": 359,
+      "decision_threshold": 0.14914128184318542
+    },
+    "Azure": {
+      "accuracy": 0.9696969696969697,
+      "precision": 0.9596199524940617,
+      "recall": 0.9901960784313726,
+      "f1": 0.9746682750301568,
+      "roc_auc": 0.9976350189198486,
+      "confusion_matrix": [
+        [
+          268,
+          17
+        ],
+        [
+          4,
+          404
+        ]
+      ],
+      "false_positives": 17,
+      "false_negatives": 4,
+      "normal_support": 285,
+      "anomalous_support": 408,
+      "decision_threshold": 0.20697009563446045
+    },
+    "GCP": {
+      "accuracy": 0.8816738816738817,
+      "precision": 0.8423423423423423,
+      "recall": 0.9689119170984456,
+      "f1": 0.9012048192771084,
+      "roc_auc": 0.9713169397984844,
+      "confusion_matrix": [
+        [
+          237,
+          70
+        ],
+        [
+          12,
+          374
+        ]
+      ],
+      "false_positives": 70,
+      "false_negatives": 12,
+      "normal_support": 307,
+      "anomalous_support": 386,
+      "decision_threshold": 0.9436782598495483
+    }
+  }
+}

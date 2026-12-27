@@ -1,0 +1,42 @@
+reproducibility:
+  seed: 42
+
+data:
+  total_events: 20000
+  total_nhis: 100
+  anomaly_ratio: 0.08
+  start_timestamp: "2026-01-01T00:00:00Z"
+  output_filename: multicloud_nhi_telemetry.csv
+
+# Sequence and network settings for the implemented LSTM anomaly detector.
+model:
+  sequence_length: 10
+  hidden_size: 32
+  num_layers: 1
+  dropout: 0.0
+
+lstm_training:
+  batch_size: 128
+  learning_rate: 0.001
+  max_epochs: 20
+  early_stopping_patience: 5
+  optimizer: Adam
+  threshold_metric: f1
+
+federated:
+  cloud_nodes: [AWS, Azure, GCP]
+  rounds: 3
+  local_epochs: 2
+
+# Starting reward assumptions for the offline containment simulator.
+# Review these with service owners before using a learned policy in production.
+rl_training:
+  action_order: [MONITOR, MICRO_SEGMENT, ISOLATE, REVOKE_CREDENTIAL]
+  reward_by_label:
+    normal: [1.0, 0.2, -4.0, -8.0]
+    anomalous: [-8.0, 2.0, 5.0, 4.0]
+
+feature_engineering:
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15

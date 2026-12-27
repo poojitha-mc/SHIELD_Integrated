@@ -1,0 +1,42 @@
+# Local Python environments and generated interpreter files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Test and coverage caches
+.pytest_cache/
+.pytest*/
+.coverage
+htmlcov/
+
+# Local databases and logs
+data/*.db
+*.log
+
+# Generated preprocessing and experiment outputs
+data/generated/*
+!data/generated/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
+!results/federated_test_metrics.json
+
+# Consolidated editor/export snapshot; the source files are tracked separately
+UPDATED_FILES_COMPLETE.md
+
+# Temporary files, local secrets, and IDE settings
+tmp*/
+.env
+.env.*
+!.env.example
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
+.vscode/
+.idea/

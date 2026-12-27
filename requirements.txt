@@ -1,0 +1,16 @@
+# Use Python 3.11 or 3.12 for the most reliable PyTorch wheel availability.
+numpy>=1.26,<3
+pandas>=2.2,<4
+scikit-learn>=1.5,<2
+torch>=2.5.1
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+PyYAML>=6.0
+pydantic>=2.8,<3
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+streamlit>=1.39,<2
+plotly>=5.24,<8
+networkx>=3.3,<4
+httpx>=0.27,<1
+pytest>=8.3,<9
