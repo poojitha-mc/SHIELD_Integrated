@@ -1,9 +1,5 @@
 # S.H.I.E.L.D. — Integrated Security Prototype
 
-For a beginner-friendly walkthrough and project-review preparation, see [README_FOR_REVIEW.md](README_FOR_REVIEW.md).
-For a short plain-language introduction, see [README_FOR_NEWCOMERS.md](README_FOR_NEWCOMERS.md).
-For a click-by-click presentation script with suggested narration, see [README_DEMO_WALKTHROUGH.md](README_DEMO_WALKTHROUGH.md).
-
 **S.H.I.E.L.D.** (Self-Healing Intelligent Enterprise Logic Defense) is an academic prototype for assessing non-human identity (NHI) activity and reviewing containment actions. It combines the federated LSTM and Person 2 GraphSAGE/SAC pipeline with a FastAPI service, Streamlit command dashboard, graph-backed Digital Twin, explainability, and a hash-chained SQLite audit log.
 
 This package uses synthetic telemetry and simulated containment. It does not connect to cloud providers or apply real access-control changes.
